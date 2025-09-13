@@ -1,0 +1,2 @@
+insert into book (id, name, author, price, status) values(101, 'Learn Java', 'ABC', 200, 'Available');
+insert into book (id, name, author, price, status) values(102, 'Spring in one week', 'John', 300, 'Available');
